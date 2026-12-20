@@ -1,0 +1,60 @@
+LV DISTRIBUTION FEEDER RESULTS
+========================================
+Scenario: unbalanced
+
+HOUSEHOLD-BASED LOAD ESTIMATES
+----------------------------------------
+Total active power = 23198.03 W
+Total reactive power = 11235.34 var
+Total apparent power = 25775.60 VA
+
+PHASE EQUIVALENT CURRENTS (RMS)
+----------------------------------------
+Phase A = 37.435 A
+Phase B = 28.570 A
+Phase C = 45.607 A
+Average phase current = 37.204 A
+
+ESTIMATED CURRENT IMBALANCE
+----------------------------------------
+Phase A deviation = 0.231 A
+Phase B deviation = -8.634 A
+Phase C deviation = 8.403 A
+Maximum absolute deviation = 8.634 A
+Estimated current imbalance = 23.21 %
+
+SIMULATED ELECTRICAL INDICATORS
+----------------------------------------
+Average current imbalance = 22.106 %
+Maximum current imbalance = 22.106 %
+Average neutral current = 18.625 A
+Maximum neutral current = 18.625 A
+Average VUF = 0.264 %
+Maximum VUF = 0.264 %
+Average transformer loading = 85.59 %
+Maximum transformer loading = 85.59 %
+
+SIMULATED POWER MEASUREMENTS
+----------------------------------------
+Average active power = 22097.50 W
+Average reactive power = 10606.86 var
+Average apparent power = 24511.32 VA
+
+FINAL-POLE VOLTAGE AND VOLTAGE DROP
+----------------------------------------
+Average transformer voltage A = 320.790 V
+Average transformer voltage B = 322.129 V
+Average transformer voltage C = 319.694 V
+
+Average final-pole voltage:
+Phase A = 315.978 V
+Phase B = 320.003 V
+Phase C = 310.436 V
+
+Average voltage drop:
+Phase A = 4.811 V (1.50 %)
+Phase B = 2.125 V (0.66 %)
+Phase C = 9.258 V (2.90 %)
+
+Minimum final-pole phase voltage = 310.436 V
+Maximum final-pole VUF = 100.000 %
